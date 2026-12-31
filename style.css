@@ -258,7 +258,8 @@ circle { stroke: var(--card); stroke-width: 2; } circle.women { fill: var(--teal
   .cards, .pair, .courses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* When one card of a pair is opened, the other keeps its own height. */
   #labor-market:has(details[open]) + #ai-exposure, #labor-market:has(+ #ai-exposure details[open]),
-  #beijing-air:has(details[open]) + #card-issuance, #beijing-air:has(+ #card-issuance details[open]) { align-self: start; }
+  #beijing-air:has(details[open]) + #card-issuance, #beijing-air:has(+ #card-issuance details[open]),
+  #iris { align-self: start; }
   .wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 2.5rem; }
   .wide .demo { margin-top: 0; }
   .wide details { grid-column: 1 / -1; margin-top: var(--pad); }
