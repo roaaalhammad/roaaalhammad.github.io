@@ -37,6 +37,20 @@ a { color: inherit; }
 [hidden] { display: none !important; }
 .wrap { width: min(100% - 2.5rem, 67.5rem); margin-inline: auto; }
 .sec { margin-top: var(--space); }
+/* Gradient words. Without support, in print or in high contrast they keep the normal text colour. */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  @media screen and (forced-colors: none) {
+    .tint { color: transparent; background: linear-gradient(90deg, #1c4f4c, #3a8f86); -webkit-background-clip: text; background-clip: text; }
+  }
+}
+.about { margin-top: clamp(2.5rem, 4vw, 3.25rem); font-size: 1.25rem; line-height: 1.6; }
+.about .big { font: 400 1.875rem/1.18 "Instrument Serif", Georgia, serif; font-synthesis: none; letter-spacing: -.01em; margin-bottom: 1.5rem; text-wrap: balance; }
+.about .big span { color: #2f7f78; }
+@media (min-width: 52rem) {
+  .about { display: grid; grid-template-columns: minmax(9rem, 1fr) minmax(0, 45rem); column-gap: 2.5rem; align-items: first baseline; }
+  .about h2 { margin: 0; }
+  .about .big { font-size: 2.625rem; }
+}
 .card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: var(--pad); min-width: 0; }
 .nb { white-space: nowrap; }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
