@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roaa Alhammad | Software, cloud and data</title>
+<meta name="description" content="Roaa Alhammad. Information Technology, Qassim University, Class of 2027. Software, cloud and data projects, with the evidence behind each skill.">
+<link rel="canonical" href="https://roaaalhammad.github.io/">
+<meta name="theme-color" content="#F9F8F4">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://roaaalhammad.github.io/">
+<meta property="og:title" content="Roaa Alhammad | Software, cloud and data">
+<meta property="og:description" content="Information Technology, Qassim University, Class of 2027. I build software, take it to the cloud, and use data and AI to find clear answers.">
+<meta property="og:image" content="https://roaaalhammad.github.io/images/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Roaa Alhammad. Information Technology, Qassim University, Class of 2027. I build software, take it to the cloud, and use data and AI to find clear answers. Beside the text, a network of connected teal points.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className = "js";</script>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+<style>
+/* Hero: size and entrance */
+.open { position: relative; overflow: hidden; overflow: clip; height: calc(100vh - var(--bar) - 1px); height: calc(100svh - var(--bar) - 1px); min-height: 33rem; max-height: 56rem; }
+.open h1 { margin: 0; font-size: var(--name); line-height: .98; letter-spacing: -.045em; }
+.open h1::after { content: none; }
+.open .study { margin: 0; font-size: 1.125rem; line-height: 1.5; }
+.open .claim { margin: 0; font-size: 1.25rem; line-height: 1.55; text-wrap: balance; }
+.open .btn { padding: .75rem 1.6rem; font-size: 1.0625rem; }
+@media (max-width: 47.99rem) { .open { height: auto; max-height: none; min-height: calc(100svh - var(--bar) - 1px); } }
+@media (prefers-reduced-motion: no-preference) {
+  .js .open h1 span { animation: none; }
+  .js .open .copy-in > * { animation: up .7s cubic-bezier(.2,.7,.3,1) both; }
+  .js .open .copy-in > :nth-child(2) { animation-delay: .12s; }
+  .js .open .copy-in > :nth-child(3) { animation-delay: .22s; }
+  .js .open .copy-in > :nth-child(4) { animation-delay: .32s; }
+}
+@keyframes up { from { opacity: 0; transform: translateY(14px); } }
+
+@font-face { font-family: "Instrument Serif"; src: url("fonts/instrument-serif.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+/* A solid bar, so nothing shows through it */
+.top { background: #f9f8f4; }
+
+/* Code access, always right under the tags */
+.code { display: flex; align-items: center; min-height: 2.125rem; font-size: .875rem; line-height: 1.4; }
+.code svg { width: 1rem; height: 1rem; flex: none; fill: currentColor; }
+.code a { position: relative; display: inline-flex; align-items: center; gap: .45rem; color: var(--teal-deep); font-weight: 500; text-decoration: none; }
+.code a::after { content: ""; position: absolute; inset: -.8rem -.75rem; } /* a larger area to tap */
+.code a:hover > span { text-decoration: underline; text-underline-offset: .22em; }
+
+/* Signature in the top bar */
+.logo { display: block; line-height: 0; }
+.logo::after { content: none; }
+.logo img { display: block; height: 44px; width: auto; }
+
+/* Hero: the name, and a small living network. */
+.net-hero { --name: clamp(5.5rem, min(10.2vw, 21vh), 9.5rem); background: #f9f8f4; color: #1c2f2f; }
+.net-hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2rem 3rem; height: 100%; }
+.net-hero h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-synthesis: none; line-height: .88; letter-spacing: -.025em; margin-left: -.03em; }
+.net-hero h1 span { display: block; }
+.net-hero .study { color: inherit; margin-top: 1.6rem; text-wrap: balance; }
+.net-hero .claim { font-size: clamp(1.375rem, 2.45vw, 1.75rem); font-weight: 500; line-height: 1.32; letter-spacing: -.005em; margin-top: 1.5rem; }
+.net-hero .actions { margin-top: 2rem; }
+.net { position: relative; width: min(43vw, 38rem, 98svh); margin-right: calc(-1 * clamp(0rem, (100vw - 67.5rem) / 2 - 1.25rem, 6.5rem)); aspect-ratio: 6 / 5; }
+.net svg, .net canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.net canvas { pointer-events: none; }
+.net { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.net.live svg { visibility: hidden; }
+.still { position: absolute; right: 1rem; bottom: 1rem; width: 2rem; height: 2rem; padding: 0; display: grid; place-items: center; color: #1c2f2f; background: #f9f8f4; border: 1px solid #b9c9c5; border-radius: 50%; cursor: pointer; }
+.still:hover { border-color: #1c2f2f; }
+.still svg { width: .75rem; height: .75rem; fill: currentColor; }
+.still .play, .still[data-paused] .pause { display: none; } .still[data-paused] .play { display: block; }
+@media (max-width: 47.99rem) {
+  .net-hero { --name: clamp(4.25rem, 23.8vw, 9rem); padding-block: 2rem 1.5rem; display: grid; }
+  .net-hero .wrap { grid-template-columns: 1fr; align-content: space-evenly; gap: 1.5rem; }
+  .net-hero .study { margin-top: 1.25rem; } .net-hero .claim { margin-top: 1.1rem; } .net-hero .actions { margin-top: 1.5rem; }
+  .net { width: min(100%, 27rem); margin-right: 0; justify-self: center; }
+  .still { right: .75rem; bottom: .75rem; }
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="images/roaa-signature.svg" width="116" height="44" alt="Roaa, back to top"></a>
+    <button type="button" class="menu js-only" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Sections">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn small" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="open net-hero" aria-label="Introduction">
+  <div class="wrap">
+    <div class="copy-in">
+      <h1><span>Roaa</span> <span>Alhammad</span></h1>
+      <p class="study">Information Technology, Qassim University, Class of 2027</p>
+      <p class="claim">I build software, take it to the cloud, and use data and AI to find clear answers.</p>
+      <p class="actions"><a class="btn solid" href="#projects">View projects</a></p>
+    </div>
+    <div class="net" id="net"><svg viewBox="0 0 720 600" aria-hidden="true" focusable="false"><path d="M203 217L91 249M203 217L147 311M203 217L176 92M203 217L119 147M203 217L260 169M203 217L274 253M377 135L446 173M377 135L328 205M377 135L284 89M377 135L440 65M377 135L352 61M544 220L622 303M544 220L446 173M544 220L456 276M544 220L561 137M544 220L631 193M544 220L541 313M291 384L321 474M291 384L250 453M291 384L252 319M291 384L178 390M291 384L417 419M291 384L320 310M481 365L604 408M481 365L487 472M481 365L456 276M481 365L405 324M481 365L417 419M481 365L541 313M604 408L622 303M604 408L578 483M604 408L541 313M604 408L667 362M487 472L433 520M487 472L578 483M487 472L417 419M622 303L541 313M622 303L663 251M622 303L667 362M433 520L362 526M446 173L456 276M139 457L202 505M139 457L178 390M321 474L250 453M321 474L417 419M321 474L362 526M456 276L405 324M91 249L147 311M91 249L119 147M91 249L42 302M147 311L78 360M147 311L178 390M328 205L365 260M328 205L260 169M328 205L274 253M250 453L202 505M250 453L178 390M513 84L561 137M513 84L440 65M405 324L365 260M252 319L178 390M252 319L320 310M252 319L274 253M365 260L320 310M176 92L284 89M176 92L119 147M284 89L260 169M284 89L352 61M279 549L202 505M279 549L362 526M561 137L631 193M78 360L42 302M440 65L352 61M631 193L663 251" fill="none" stroke="#2F6B66" stroke-opacity=".38" stroke-width="2"/><circle cx="203" cy="217" r="18" fill="#2F6B66"/><circle cx="377" cy="135" r="18" fill="#2F6B66"/><circle cx="544" cy="220" r="15" fill="#2F6B66"/><circle cx="291" cy="384" r="15" fill="#2F6B66"/><circle cx="481" cy="365" r="16" fill="#2F6B66"/><circle cx="604" cy="408" r="16" fill="#2F6B66"/><circle cx="487" cy="472" r="6" fill="#2F6B66"/><circle cx="622" cy="303" r="8" fill="#9CC3BE"/><circle cx="433" cy="520" r="11" fill="#2F6B66"/><circle cx="446" cy="173" r="8" fill="#6FA39E"/><circle cx="139" cy="457" r="10" fill="#6FA39E"/><circle cx="321" cy="474" r="5" fill="#9CC3BE"/><circle cx="456" cy="276" r="8" fill="#2F6B66"/><circle cx="91" cy="249" r="6" fill="#2F6B66"/><circle cx="147" cy="311" r="6" fill="#2F6B66"/><circle cx="328" cy="205" r="11" fill="#9CC3BE"/><circle cx="250" cy="453" r="8" fill="#6FA39E"/><circle cx="513" cy="84" r="7" fill="#6FA39E"/><circle cx="405" cy="324" r="11" fill="#2F6B66"/><circle cx="252" cy="319" r="8" fill="#2F6B66"/><circle cx="365" cy="260" r="11" fill="#2F6B66"/><circle cx="176" cy="92" r="11" fill="#6FA39E"/><circle cx="284" cy="89" r="8" fill="#2F6B66"/><circle cx="119" cy="147" r="10" fill="#2F6B66"/><circle cx="279" cy="549" r="5" fill="#6FA39E"/><circle cx="578" cy="483" r="6" fill="#2F6B66"/><circle cx="561" cy="137" r="6" fill="#2F6B66"/><circle cx="78" cy="360" r="6" fill="#2F6B66"/><circle cx="440" cy="65" r="11" fill="#6FA39E"/><circle cx="202" cy="505" r="11" fill="#2F6B66"/><circle cx="260" cy="169" r="6" fill="#2F6B66"/><circle cx="178" cy="390" r="5" fill="#2F6B66"/><circle cx="631" cy="193" r="10" fill="#6FA39E"/><circle cx="417" cy="419" r="8" fill="#2F6B66"/><circle cx="541" cy="313" r="7" fill="#9CC3BE"/><circle cx="352" cy="61" r="11" fill="#2F6B66"/><circle cx="362" cy="526" r="8" fill="#2F6B66"/><circle cx="42" cy="302" r="11" fill="#6FA39E"/><circle cx="663" cy="251" r="6" fill="#6FA39E"/><circle cx="320" cy="310" r="8" fill="#9CC3BE"/><circle cx="274" cy="253" r="5" fill="#9CC3BE"/><circle cx="667" cy="362" r="11" fill="#9CC3BE"/><circle cx="412" cy="154" style="stroke:none" r="19.5" fill="#1C4F4C" fill-opacity=".2"/><circle cx="412" cy="154" r="8.5" fill="#1C4F4C" stroke="#F9F8F4" stroke-width="3"/></svg></div>
+  </div>
+  <button type="button" class="still" id="still" aria-label="Pause animation" hidden><svg viewBox="0 0 12 12" aria-hidden="true"><path class="pause" d="M2 1h3v10H2zM7 1h3v10H7z"/><path class="play" d="M2.5 1l8 5-8 5z"/></svg></button>
+</section>
+
+<section id="projects" class="sec wrap">
+  <div class="bar">
+    <h2>Projects</h2>
+    <div class="filter js-only" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="cloud" aria-pressed="false">Cloud</button>
+      <button type="button" data-f="software" aria-pressed="false">Software</button>
+      <button type="button" data-f="data" aria-pressed="false">Data</button>
+      <button type="button" data-f="ai" aria-pressed="false">AI</button>
+    </div>
+    <p class="vh" role="status" id="count"></p>
+  </div>
+  <div class="cards">
+<article id="fraudradar" class="card wide" data-cat="ai data">
+<div class="text">
+<h3>FraudRadar</h3>
+<p class="role">Graduation project. I led a team of 4.</p>
+<p>Detects financial fraud in Arabic posts and shows which words influenced each result.</p>
+<dl class="nums"><div><dt>precision</dt><dd>94.5%</dd></div><div><dt>recall</dt><dd>75%</dd></div></dl><ul class="tags" aria-label="Tools"><li>Python</li><li>PyTorch</li><li>Hugging Face Transformers</li><li>Scikit-learn</li><li>Streamlit</li></ul>
+</div>
+<figure class="demo">
+      <blockquote lang="ar" dir="rtl">مبروك! تم اختيارك <mark class="s3">للفوز بجائزة مالية</mark>. <mark class="s4">حوّل رسوم التسجيل</mark> <mark class="s2">الآن</mark> عبر <mark class="s2">الرابط</mark> لاستلام المبلغ <mark class="s3">خلال ساعة</mark>.</blockquote>
+      <p class="gloss">Congratulations! You have been chosen <mark class="s3">to win a cash prize</mark>. <mark class="s4">Transfer the registration fee</mark> <mark class="s2">now</mark> through <mark class="s2">the link</mark> to receive the amount <mark class="s3">within an hour</mark>.</p>
+      <figcaption><strong>Illustration, not live model output.</strong> Invented post. Darker means more influence.</figcaption>
+    </figure><details>
+<summary>Details<span class="vh"> about FraudRadar</span></summary>
+<div class="more"><div><p>The team collected and labelled 3,291 Arabic posts from X, and kept 653 for testing.</p><div class="split-bar" aria-hidden="true"><span></span><span></span></div>
+        <p class="split-key"><span>Fraud 495 (15%)</span> <span>Not fraud 2,796 (85%)</span></p></div>
+<div><p>Posts were found on X by keyword. Near-duplicates were removed, then the team labelled each post against written rules and discussed the unclear cases.</p>
+<p>We compared 7 models. The results are for the final ensemble on the 653 test posts. For training, 472 newer fraud posts were added, labelled by a language model.</p></div></div>
+</details>
+</article>
+<article id="labor-market" class="card" data-cat="data">
+<div class="text">
+<h3>Saudi Labor Market</h3>
+<p>Tracks unemployment among Saudi nationals since 2021, by gender, region and age.</p>
+<dl class="nums"><div><dt>women, down from 21.7%</dt><dd>9.6%</dd></div><div><dt>men, down from 7.4%</dt><dd>4.8%</dd></div></dl><ul class="tags" aria-label="Tools"><li>Python</li><li>pandas</li><li>Power BI</li><li>Excel</li></ul><p class="code"><a href="https://github.com/roaaalhammad/saudi-labor-market-analysis"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub<span class="vh">: Saudi Labor Market</span></span></a></p>
+</div>
+<details>
+<summary>Details<span class="vh"> about Saudi Labor Market</span></summary>
+<div class="more"><figure class="chart" id="chart">
+      <p class="readout">Unemployment rate, <b id="rq">2026 Q2</b></p>
+<div class="plot" id="plot"><svg class="sml" viewBox="0 0 358 340" data-l="30" data-step="13.1429" data-t="34" data-h="272" aria-hidden="true" focusable="false"><line class="grid base" x1="30" x2="306" y1="306.0" y2="306.0"/><text class="ax" x="22" y="310.0" text-anchor="end">0</text><line class="grid" x1="30" x2="306" y1="251.6" y2="251.6"/><text class="ax" x="22" y="255.6" text-anchor="end">5</text><line class="grid" x1="30" x2="306" y1="197.2" y2="197.2"/><text class="ax" x="22" y="201.2" text-anchor="end">10</text><line class="grid" x1="30" x2="306" y1="142.8" y2="142.8"/><text class="ax" x="22" y="146.8" text-anchor="end">15</text><line class="grid" x1="30" x2="306" y1="88.4" y2="88.4"/><text class="ax" x="22" y="92.4" text-anchor="end">20</text><line class="grid" x1="30" x2="306" y1="34.0" y2="34.0"/><text class="ax" x="22" y="38.0" text-anchor="end">25%</text><line class="tick" x1="30.0" x2="30.0" y1="306.0" y2="315.0"/><text class="ax" x="30.0" y="331.0" text-anchor="middle">2021</text><line class="tick" x1="43.1" x2="43.1" y1="306.0" y2="310.0"/><line class="tick" x1="56.3" x2="56.3" y1="306.0" y2="310.0"/><line class="tick" x1="69.4" x2="69.4" y1="306.0" y2="310.0"/><line class="tick" x1="82.6" x2="82.6" y1="306.0" y2="315.0"/><text class="ax" x="82.6" y="331.0" text-anchor="middle">2022</text><line class="tick" x1="95.7" x2="95.7" y1="306.0" y2="310.0"/><line class="tick" x1="108.9" x2="108.9" y1="306.0" y2="310.0"/><line class="tick" x1="122.0" x2="122.0" y1="306.0" y2="310.0"/><line class="tick" x1="135.1" x2="135.1" y1="306.0" y2="315.0"/><text class="ax" x="135.1" y="331.0" text-anchor="middle">2023</text><line class="tick" x1="148.3" x2="148.3" y1="306.0" y2="310.0"/><line class="tick" x1="161.4" x2="161.4" y1="306.0" y2="310.0"/><line class="tick" x1="174.6" x2="174.6" y1="306.0" y2="310.0"/><line class="tick" x1="187.7" x2="187.7" y1="306.0" y2="315.0"/><text class="ax" x="187.7" y="331.0" text-anchor="middle">2024</text><line class="tick" x1="200.9" x2="200.9" y1="306.0" y2="310.0"/><line class="tick" x1="214.0" x2="214.0" y1="306.0" y2="310.0"/><line class="tick" x1="227.1" x2="227.1" y1="306.0" y2="310.0"/><line class="tick" x1="240.3" x2="240.3" y1="306.0" y2="315.0"/><text class="ax" x="240.3" y="331.0" text-anchor="middle">2025</text><line class="tick" x1="253.4" x2="253.4" y1="306.0" y2="310.0"/><line class="tick" x1="266.6" x2="266.6" y1="306.0" y2="310.0"/><line class="tick" x1="279.7" x2="279.7" y1="306.0" y2="310.0"/><line class="tick" x1="292.9" x2="292.9" y1="306.0" y2="315.0"/><text class="ax" x="292.9" y="331.0" text-anchor="middle">2026</text><line class="tick" x1="306.0" x2="306.0" y1="306.0" y2="310.0"/><line class="change" x1="89.1" x2="89.1" y1="28" y2="306.0"/><text class="chg" x="89.1" y="22" text-anchor="middle">A</text><line class="change" x1="233.7" x2="233.7" y1="28" y2="306.0"/><text class="chg" x="233.7" y="22" text-anchor="middle">B</text><line class="change" x1="246.8" x2="246.8" y1="28" y2="306.0"/><text class="chg" x="246.8" y="22" text-anchor="middle">C</text><path class="line men" pathLength="1" d="M30.0 225.5L43.1 236.4L56.3 238.5L69.4 247.2L82.6 249.4L95.7 252.7L108.9 258.1L122.0 259.2L135.1 254.9L148.3 256.0L161.4 254.9L174.6 256.0L187.7 260.3L200.9 262.5L214.0 254.9L227.1 259.2L240.3 262.5L253.4 259.2L266.6 251.6L279.7 245.1L292.9 252.7L306.0 253.8"/><text class="nm" x="318" y="258.8">Men</text><path class="line women" pathLength="1" d="M30.0 69.9L43.1 59.0L56.3 64.5L69.4 56.8L82.6 85.1L95.7 93.8L108.9 80.8L122.0 135.2L135.1 128.7L148.3 133.0L161.4 125.4L174.6 154.8L187.7 151.5L200.9 166.7L214.0 158.0L227.1 176.5L240.3 191.8L253.4 183.1L266.6 174.4L279.7 193.9L292.9 208.1L306.0 201.6"/><text class="nm" x="318" y="206.6">Women</text><g class="now"><line class="cross" x1="306.0" x2="306.0" y1="34" y2="306.0"/><circle class="men" r="5.5" cx="306.0" cy="253.8"/><text class="val men" x="306.0" y="239.8" text-anchor="middle">4.8%</text><circle class="women" r="5.5" cx="306.0" cy="201.6"/><text class="val women" x="306.0" y="187.6" text-anchor="middle">9.6%</text></g></svg></div>
+      <figcaption>Source: GASTAT survey estimates, 2021 Q1 to 2026 Q2. The collection method changed at A, B and C, so part of the fall may come from the method.</figcaption>
+    </figure>
+<p>In 2026 Q2, unemployment ranged from 4.2% in Riyadh to 10.4% in Northern Borders. It was highest at ages 15 to 24, at 15.2%.</p>
+<p><a class="link" href="images/saudi-labor-market-dashboard.png">Open the Power BI dashboard</a></p>
+<h4>How the data was collected</h4><dl class="methods">
+            <div><dt>Start</dt><dd>Phone interviews</dd></div>
+            <div><dt>A</dt><dd>From 2022 Q2, in person and by phone</dd></div>
+            <div><dt>B</dt><dd>2025 Q1 only, in person</dd></div>
+            <div><dt>C</dt><dd>From 2025 Q2, in person and by phone</dd></div>
+          </dl>
+<h4>Unemployment rate by quarter</h4><div class="scroll" tabindex="0" role="region" aria-label="Unemployment values"><table id="values"><thead><tr><th scope="col">Quarter</th><th scope="col">Women</th><th scope="col">Men</th></tr></thead><tbody><tr><th scope="row">2021 Q1</th><td>21.7%</td><td>7.4%</td></tr><tr><th scope="row">2021 Q2</th><td>22.7%</td><td>6.4%</td></tr><tr><th scope="row">2021 Q3</th><td>22.2%</td><td>6.2%</td></tr><tr><th scope="row">2021 Q4</th><td>22.9%</td><td>5.4%</td></tr><tr><th scope="row">2022 Q1</th><td>20.3%</td><td>5.2%</td></tr><tr><th scope="row">2022 Q2</th><td>19.5%</td><td>4.9%</td></tr><tr><th scope="row">2022 Q3</th><td>20.7%</td><td>4.4%</td></tr><tr><th scope="row">2022 Q4</th><td>15.7%</td><td>4.3%</td></tr><tr><th scope="row">2023 Q1</th><td>16.3%</td><td>4.7%</td></tr><tr><th scope="row">2023 Q2</th><td>15.9%</td><td>4.6%</td></tr><tr><th scope="row">2023 Q3</th><td>16.6%</td><td>4.7%</td></tr><tr><th scope="row">2023 Q4</th><td>13.9%</td><td>4.6%</td></tr><tr><th scope="row">2024 Q1</th><td>14.2%</td><td>4.2%</td></tr><tr><th scope="row">2024 Q2</th><td>12.8%</td><td>4.0%</td></tr><tr><th scope="row">2024 Q3</th><td>13.6%</td><td>4.7%</td></tr><tr><th scope="row">2024 Q4</th><td>11.9%</td><td>4.3%</td></tr><tr><th scope="row">2025 Q1</th><td>10.5%</td><td>4.0%</td></tr><tr><th scope="row">2025 Q2</th><td>11.3%</td><td>4.3%</td></tr><tr><th scope="row">2025 Q3</th><td>12.1%</td><td>5.0%</td></tr><tr><th scope="row">2025 Q4</th><td>10.3%</td><td>5.6%</td></tr><tr><th scope="row">2026 Q1</th><td>9.0%</td><td>4.9%</td></tr><tr><th scope="row">2026 Q2</th><td>9.6%</td><td>4.8%</td></tr></tbody></table></div></div>
+</details>
+</article>
+<article id="ai-exposure" class="card" data-cat="data">
+<div class="text">
+<h3>AI Exposure of Saudi Jobs</h3>
+<p>Shows which jobs generative AI could affect most. Clerical work ranks first, and it employs:</p>
+<dl class="nums"><div><dt>of working Saudi women</dt><dd>20.8%</dd></div><div><dt>of working Saudi men</dt><dd>10.4%</dd></div></dl><ul class="tags" aria-label="Tools"><li>Python</li><li>pandas</li><li>Power BI</li><li>Excel</li></ul><p class="code"><a href="https://github.com/roaaalhammad/ai-exposure-saudi-jobs"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub<span class="vh">: AI Exposure of Saudi Jobs</span></span></a></p>
+</div>
+<details>
+<summary>Details<span class="vh"> about AI Exposure of Saudi Jobs</span></summary>
+<div class="more"><a class="shot" href="images/ai-exposure-saudi-jobs-dashboard.png"><img src="images/ai-exposure-saudi-jobs-dashboard.webp" width="1070" height="598" loading="lazy" alt="Power BI dashboard of the most AI-exposed occupations and where Saudi women and men work. Opens at full size."></a>
+<p>Exposure measures what AI could do. It is not a prediction of job losses.</p>
+<p>Exposure scores: Gmyrek et al. (2025), ILO Working Paper 140, CC BY 4.0, averaged by job group. Employment: GASTAT, 2026 Q2.</p></div>
+</details>
+</article>
+<article id="beijing-air" class="card" data-cat="data ai">
+<div class="text">
+<h3>Beijing Air Quality</h3>
+<p class="role">Data science course project.</p>
+<p>Estimates PM2.5 pollution from other pollutant, weather and time readings taken in the same hour. I built the interactive dashboard and worked on data cleaning and analysis.</p>
+<dl class="nums"><div><dt>R² on unseen data</dt><dd>0.94</dd></div><div><dt>µg/m³ mean absolute error</dt><dd>12.13</dd></div></dl><ul class="tags" aria-label="Tools"><li>Python</li><li>pandas</li><li>Scikit-learn</li><li>Matplotlib</li><li>Seaborn</li><li>Streamlit</li></ul>
+</div>
+<details>
+<summary>Details<span class="vh"> about Beijing Air Quality</span></summary>
+<div class="more"><figure class="bars">
+      <h4>What the model relied on most</h4>
+      <ul><li><span class="bl">PM10 <small>coarser particles</small></span><span class="bt" aria-hidden="true"><span style="width:79.73%"></span></span><b>79.7%</b></li><li><span class="bl">CO <small>carbon monoxide</small></span><span class="bt" aria-hidden="true"><span style="width:12.36%"></span></span><b>12.4%</b></li><li><span class="bl">Dew point</span><span class="bt" aria-hidden="true"><span style="width:1.81%"></span></span><b>1.8%</b></li><li><span class="bl">All 18 other inputs</span><span class="bt" aria-hidden="true"><span style="width:6.10%"></span></span><b>6.1%</b></li></ul>
+      <figcaption>Share of the Random Forest’s feature importance. PM10 counts every particle up to 10 µm, so it already includes PM2.5.</figcaption>
+    </figure>
+<p>The public Beijing Multi-Site Air Quality dataset has 420,768 hourly rows from 12 stations, 2013 to 2017.</p>
+<p>We merged the 12 files, filled gaps by time for each station, capped outliers and built time features. A Random Forest was trained on the first 80% by time and tested on the last 20%.</p></div>
+</details>
+</article>
+<article id="card-issuance" class="card" data-cat="cloud software">
+<div class="text">
+<h3>Card Issuance System</h3>
+<p class="role">Internship project.</p>
+<p>A system for issuing employee cards. I built the backend and the manager and communications pages, connected the frontend to the API, and deployed the backend to AWS.</p>
+<ul class="tags" aria-label="Tools"><li>ASP.NET Core</li><li>React</li><li>SQL Server</li><li>Docker</li><li>AWS Elastic Beanstalk</li><li>Amazon RDS</li></ul>
+</div>
+<details>
+<summary>Details<span class="vh"> about Card Issuance System</span></summary>
+<div class="more"><figure class="arch">
+        <div class="arch-flow">
+          <div class="node"><b>React</b><span>Frontend</span></div>
+          <div class="wire" aria-hidden="true"></div>
+          <div class="aws">
+            <p>AWS</p>
+            <div class="node main"><b>ASP.NET Core</b><span>Backend on Elastic Beanstalk</span></div>
+            <div class="wire" aria-hidden="true"></div>
+            <div class="node"><b>SQL Server</b><span>Database on RDS</span></div>
+          </div>
+        </div>
+    </figure></div>
+</details>
+</article>
+<div id="more">
+<article id="governx" class="card" data-cat="cloud software">
+<div class="text">
+<h3>GovernX</h3>
+<p>Android app for IT and cybersecurity policies. In a team, I implemented Firebase Authentication, designed the interface and contributed to the policy features.</p>
+<ul class="tags" aria-label="Tools"><li>Java</li><li>Android</li><li>Firestore</li></ul><p class="code"><a href="https://github.com/roaaalhammad/GovernX-Mobile-App"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub<span class="vh">: GovernX</span></span></a></p>
+</div>
+
+</article>
+<article id="library-database" class="card" data-cat="data">
+<div class="text">
+<h3>Library Database</h3>
+<p>Academic project. A 3NF database with views and access roles.</p>
+<ul class="tags" aria-label="Tools"><li>Oracle SQL</li></ul><p class="code"><a href="https://github.com/roaaalhammad/library-database-system"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub<span class="vh">: Library Database</span></span></a></p>
+</div>
+
+</article>
+<article id="visit-saudi" class="card" data-cat="software">
+<div class="text">
+<h3>Visit Saudi</h3>
+<p>Tourism website. I led the team and built the PHP backend.</p>
+<ul class="tags" aria-label="Tools"><li>PHP</li><li>JavaScript</li><li>MySQL</li></ul>
+</div>
+
+</article>
+<article id="python-sql" class="card" data-cat="data">
+<div class="text">
+<h3>Python and SQL</h3>
+<p>Practice project. An employee database run from Python.</p>
+<ul class="tags" aria-label="Tools"><li>Python</li><li>PostgreSQL</li><li>MySQL</li></ul><p class="code"><a href="https://github.com/roaaalhammad/python-sql-employee-management"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub<span class="vh">: Python and SQL</span></span></a></p>
+</div>
+
+</article>
+<article id="iris" class="card" data-cat="ai">
+<div class="text">
+<h3>Iris Classification</h3>
+<p>Predicts an iris species from four measurements. I led the team.</p>
+<ul class="tags" aria-label="Tools"><li>Python</li><li>KNN</li><li>Scikit-learn</li><li>pandas</li></ul><p class="code"><a href="https://github.com/roaaalhammad/Iris-Classification-Project"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub<span class="vh">: Iris Classification</span></span></a></p>
+</div>
+
+</article>
+</div>
+  </div>
+  <button type="button" class="btn js-only" id="toggle" aria-expanded="false" aria-controls="more">Show more projects</button>
+</section>
+
+<section id="skills" class="sec wrap">
+  <h2>Skills</h2>
+  <div class="card">
+<div class="skill"><div><h3>Cloud</h3><p>I deploy applications and connect them to managed databases and <span class="nb">sign-in</span> services.</p></div><ul class="tags" aria-label="Cloud skills"><li>AWS Elastic Beanstalk</li><li>AWS RDS</li><li>Docker</li><li>Firebase Authentication</li><li>Firestore</li></ul></div>
+<div class="skill"><div><h3>Software</h3><p>I build web and mobile applications, front end and back end.</p></div><ul class="tags" aria-label="Software skills"><li>ASP.NET Core</li><li>React</li><li>JavaScript</li><li>PHP</li><li>Java</li><li>Android</li></ul></div>
+<div class="skill"><div><h3>Data</h3><p>I clean data, query it, and turn it into dashboards people can read.</p><p class="fine">SQL on Oracle, SQL Server, MySQL and PostgreSQL</p></div><ul class="tags" aria-label="Data skills"><li>Power BI</li><li>SQL</li><li>Python</li><li>Excel</li><li>pandas</li><li>Streamlit</li></ul></div>
+<div class="skill"><div><h3>AI</h3><p>I train and compare models, and show why they decide what they do.</p></div><ul class="tags" aria-label="AI skills"><li>PyTorch</li><li>Transformers</li><li>Scikit-learn</li></ul></div>
+<p class="also">Also familiar with: Flutter, Dart</p>
+  </div>
+</section>
+
+<div id="experience" class="sec wrap pair">
+  <section>
+    <h2>Experience</h2>
+    <div class="card"><h3>Full-Stack Developer Intern</h3><p>Al Qassim Region Municipality, 2026, 3 months</p></div>
+  </section>
+  <section>
+    <h2>Education</h2>
+    <div class="card"><h3>Information Technology, Qassim University</h3><p>Class of 2027</p></div>
+  </section>
+</div>
+
+<section id="courses" class="sec wrap">
+  <h2>Courses</h2>
+  <ul class="card courses"><li><h3>Data Analysis Bootcamp</h3><p>Google Developer Groups On Campus, 2025</p></li><li><h3>SQL Database Application using Python</h3><p>Tuwaiq Academy, 2026</p></li><li><h3>Oracle Database 12c: Advanced SQL</h3><p>LinkedIn Learning, 2025</p></li><li><h3>Oracle Database 12c: Security</h3><p>LinkedIn Learning, 2025</p></li></ul>
+</section>
+</main>
+
+<footer id="contact" class="sec wrap">
+  <div class="card contact">
+    <h2>Get in touch</h2>
+    <ul>
+      <li><a class="link" href="mailto:roaaalhaamad@gmail.com">Email</a> <button type="button" class="copy js-only" id="copy"><span class="vh">Copy email address</span><span aria-hidden="true">Copy</span></button><span class="vh" role="status" id="copied"></span></li>
+      <li><a class="link" href="https://www.linkedin.com/in/roaa-alhammad">LinkedIn</a></li>
+      <li><a class="link" href="https://github.com/roaaalhammad">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+/* The network. The finished picture is a plain SVG; this redraws the same points on a canvas and lets them drift.
+   P: x, y, radius, colour. E: pairs of linked points. */
+(function () {
+  var W = 720, H = 600, C = ["#2F6B66", "#6FA39E", "#9CC3BE"], P = [[203,217,18,0],[377,135,18,0],[544,220,15,0],[291,384,15,0],[481,365,16,0],[604,408,16,0],[487,472,6,0],[622,303,8,2],[433,520,11,0],[446,173,8,1],[139,457,10,1],[321,474,5,2],[456,276,8,0],[91,249,6,0],[147,311,6,0],[328,205,11,2],[250,453,8,1],[513,84,7,1],[405,324,11,0],[252,319,8,0],[365,260,11,0],[176,92,11,1],[284,89,8,0],[119,147,10,0],[279,549,5,1],[578,483,6,0],[561,137,6,0],[78,360,6,0],[440,65,11,1],[202,505,11,0],[260,169,6,0],[178,390,5,0],[631,193,10,1],[417,419,8,0],[541,313,7,2],[352,61,11,0],[362,526,8,0],[42,302,11,1],[663,251,6,1],[320,310,8,2],[274,253,5,2],[667,362,11,2]], E = [[0,13],[0,14],[0,21],[0,23],[0,30],[0,40],[1,9],[1,15],[1,22],[1,28],[1,35],[2,7],[2,9],[2,12],[2,26],[2,32],[2,34],[3,11],[3,16],[3,19],[3,31],[3,33],[3,39],[4,5],[4,6],[4,12],[4,18],[4,33],[4,34],[5,7],[5,25],[5,34],[5,41],[6,8],[6,25],[6,33],[7,34],[7,38],[7,41],[8,36],[9,12],[10,29],[10,31],[11,16],[11,33],[11,36],[12,18],[13,14],[13,23],[13,37],[14,27],[14,31],[15,20],[15,30],[15,40],[16,29],[16,31],[17,26],[17,28],[18,20],[19,31],[19,39],[19,40],[20,39],[21,22],[21,23],[22,30],[22,35],[24,29],[24,36],[26,32],[27,37],[28,35],[32,38]], START = 6;
+  var box = document.getElementById("net"), btn = document.getElementById("still"), cv = document.createElement("canvas"), g = cv.getContext("2d");
+  var calm = matchMedia("(prefers-reduced-motion: reduce)"), IN = 1.5;
+  if (!g || !window.IntersectionObserver || !window.ResizeObserver) return;
+  var seed = 11, t = 0, last = 0, raf = 0, k = 1, dpr = 1, seen = true, paused = false, mouse = null;
+  function rnd() { seed = seed * 16807 % 2147483647; return seed / 2147483647; }
+  function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
+  function ease(u) { u = clamp(u, 0, 1); return 1 - Math.pow(1 - u, 3); }
+
+  var pts = P.map(function (p) {
+    return { x: p[0], y: p[1], r: p[2], c: C[p[3]], links: [], px: p[0], py: p[1], mx: 0, my: 0, vx: 0, vy: 0,
+      sx: clamp(p[0] + (rnd() - .5) * 460, 20, W - 20), sy: clamp(p[1] + (rnd() - .5) * 420, 20, H - 20), wait: rnd() * .25,
+      a: 5 + rnd() * 5, b: 5 + rnd() * 5, u: 6.283 / (9 + rnd() * 7), v: 6.283 / (10 + rnd() * 8), f: rnd() * 6.283, h: rnd() * 6.283 };
+  });
+  E.forEach(function (e) { pts[e[0]].links.push(e[1]); pts[e[1]].links.push(e[0]); });
+  /* The green dot: which line it is on, how far along, its speed, and its escape route. */
+  var dot = { from: E[START][0], to: E[START][1], at: .5, v: 0, route: [], flee: false, plan: 0, x: 0, y: 0, turn: null };
+  var CALM = 62, tap = null, old = null, rush = 0, KEEP = 34;
+  function far(m, x, y) { return m ? Math.hypot(x - m.x, y - m.y) : 1e4; }
+  function spot() { var A = pts[dot.from], B = pts[dot.to]; return { x: A.px + (B.px - A.px) * dot.at, y: A.py + (B.py - A.py) * dot.at }; }
+
+  /* Length of a line, made much "longer" the closer it passes to the mouse. */
+  function risk(a, b, m) {
+    var dx = b.x - a.x, dy = b.y - a.y, L2 = dx * dx + dy * dy || 1, u = clamp(((m.x - a.x) * dx + (m.y - a.y) * dy) / L2, 0, 1);
+    var q = Math.max(0, 1 - far(m, a.x + dx * u, a.y + dy * u) / 160);
+    return Math.sqrt(L2) * (1 + 16 * q * q);
+  }
+  function at(i) { return { x: pts[i].px, y: pts[i].py }; }
+
+  /* Safest way to a point far from the mouse. If every way passes close, it takes the least close one: it slips past. */
+  function escape(m) {
+    var n = pts.length, cost = [], prev = [], done = [], i, j, c, best, here = spot(), goal = -1, top = 1e9, wide = 0;
+    for (i = 0; i < n; i++) { cost[i] = 1e9; prev[i] = -1; wide = Math.max(wide, far(m, pts[i].px, pts[i].py)); }
+    cost[dot.to] = risk(here, at(dot.to), m); cost[dot.from] = risk(here, at(dot.from), m) + 50;
+    for (;;) {
+      best = -1; for (i = 0; i < n; i++) if (!done[i] && cost[i] < 1e9 && (best < 0 || cost[i] < cost[best])) best = i;
+      if (best < 0) break;
+      done[best] = true;
+      for (j = 0; j < pts[best].links.length; j++) {
+        i = pts[best].links[j]; c = cost[best] + risk(at(best), at(i), m);
+        if (c < cost[i]) { cost[i] = c; prev[i] = best; }
+      }
+    }
+    for (i = 0; i < n; i++) {
+      c = far(m, pts[i].px, pts[i].py);
+      if (c >= Math.min(260, wide) && cost[i] - .8 * c < top) { top = cost[i] - .8 * c; goal = i; }
+    }
+    var way = []; for (i = goal; i >= 0; i = prev[i]) way.unshift(i);
+    if (way[0] === dot.from) { dot.from = dot.to; dot.to = way[0]; dot.at = 1 - dot.at; dot.v *= -.2; }
+    dot.route = way.slice(1);
+  }
+  function onward(m) {
+    if (dot.route.length) return dot.route.shift();
+    var L = pts[dot.to].links, next = L.filter(function (i) { return i !== dot.from; }), safe;
+    if (!next.length) next = L;
+    if (m) { safe = next.filter(function (i) { return far(m, pts[i].px, pts[i].py) > 200; }); if (safe.length) next = safe; }
+    return next[Math.floor(Math.random() * next.length)];
+  }
+  function run(dt, mouseAt) {
+    var m = mouseAt || (tap && t < tap.until ? tap : null), here = spot(), d = far(m, here.x, here.y), reach = m ? m.reach || 140 + Math.min(110, rush * .08) : 0;
+    if (m && !dot.flee && d < reach) { dot.flee = true; dot.plan = 0; }
+    if (dot.flee && (!m || d > 330 || (!dot.route.length && d > reach + 20))) { dot.flee = false; dot.route = []; }
+    if (dot.flee && (dot.plan -= dt) <= 0) { escape(m); dot.plan = .12; dot.v = Math.max(dot.v, 180); }
+    var want = dot.flee ? Math.max(560 + 1100 * clamp(1 - d / reach, 0, 1), Math.min(3400, rush * 1.4) * clamp(1.6 - d / 200, 0, 1)) : CALM;
+    dot.v += (want - dot.v) * (1 - Math.exp(-dt * (dot.flee ? 18 : 3.6)));
+    var go = dot.v * dt, A, B, len, left, guard = 0;
+    while (guard++ < 12) {
+      A = pts[dot.from]; B = pts[dot.to]; len = Math.hypot(B.px - A.px, B.py - A.py) || 1; left = (1 - dot.at) * len;
+      if (go < left) { dot.at = Math.max(0, dot.at + go / len); break; }
+      go -= left; var next = onward(m); dot.from = dot.to; dot.to = next; dot.at = 0;
+    }
+    here = spot();
+    var s = 1 - Math.exp(-dt * Math.max(48, dot.v / 22));
+    dot.x += (here.x - dot.x) * s; dot.y += (here.y - dot.y) * s;
+    /* It never goes under the pointer: that close, it slides around it like soap. */
+    if (mouseAt && (d = far(m, dot.x, dot.y)) < KEEP) {
+      var aim = d > .5 ? Math.atan2(dot.y - m.y, dot.x - m.x) : Math.atan2(pts[dot.to].py - m.y, pts[dot.to].px - m.x), swing;
+      if (dot.turn === null) dot.turn = aim;
+      swing = Math.atan2(Math.sin(aim - dot.turn), Math.cos(aim - dot.turn));
+      dot.turn += clamp(swing, -dt * 22, dt * 22);
+      dot.x = m.x + Math.cos(dot.turn) * KEEP; dot.y = m.y + Math.sin(dot.turn) * KEEP;
+    } else dot.turn = null;
+    dot.x = clamp(dot.x, 14, W - 14); dot.y = clamp(dot.y, 14, H - 14);
+  }
+
+  /* "Try me": beside the dot, level with its centre, 12px from the halo. If a point is in the way it fades and
+     returns on the other side. It is only drawn, so screen readers never meet it. */
+  var tag = { x: 0, y: 0, a: 0, done: false, side: -1 };
+  function clear(x, y, w, h, rest) {
+    if (x - w / 2 < 4 || x + w / 2 > W - 4 || y - h / 2 < 4 || y + h / 2 > H - 4) return -99;
+    var best = 99, i, p, dx, dy;
+    for (i = 0; i < pts.length; i++) {
+      p = pts[i]; dx = Math.max(0, Math.abs((rest ? p.x : p.px) - x) - w / 2); dy = Math.max(0, Math.abs((rest ? p.y : p.py) - y) - h / 2);
+      best = Math.min(best, Math.sqrt(dx * dx + dy * dy) - p.r);
+    }
+    return best;
+  }
+  /* The first stroll: of many ordinary walks through the network, take one with room for the label beside the dot. */
+  function stroll() {
+    var f = 14 / k, w = f * 3.1, off = Math.max(8.5, 5 / k) * 2.3 + 12 / k + w / 2, map = {}, best = -1e9, pick = null, n, i;
+    function look(a, b) {
+      var key = a + "-" + b; if (map[key]) return map[key];
+      var A = pts[a], B = pts[b], m = Math.max(2, Math.round(Math.hypot(B.x - A.x, B.y - A.y) / 10)), out = [], q, x, y;
+      for (q = 0; q < m; q++) { x = A.x + (B.x - A.x) * q / m; y = A.y + (B.y - A.y) * q / m; out.push([clear(x - off, y, w, f, 1) > 7, clear(x + off, y, w, f, 1) > 7]); }
+      return map[key] = out;
+    }
+    for (n = 0; n < 1500; n++) {
+      var e = E[Math.floor(Math.random() * E.length)], way = n % 2 ? [e[0], e[1]] : [e[1], e[0]], all = look(way[0], way[1]).slice(), score = 0, side = -1;
+      all = all.slice(all.length >> 1);
+      while (all.length < 56) {
+        var last = way[way.length - 1], nx = pts[last].links.filter(function (z) { return way.indexOf(z) < 0; });
+        if (!nx.length) break;
+        way.push(nx[Math.floor(Math.random() * nx.length)]); all = all.concat(look(last, way[way.length - 1]));
+      }
+      if (all.length < 56) continue;
+      for (i = 0; i < 56; i++) {
+        if (side < 0 || !all[i][side]) {
+          var L = 0, R = 0; while (all[i + L] && all[i + L][0]) L++; while (all[i + R] && all[i + R][1]) R++;
+          if (side >= 0) score -= 5;
+          side = L || R ? (L > R ? 0 : 1) : -1;
+        }
+        if (side >= 0) score++;
+      }
+      if (score > best) { best = score; pick = way; }
+    }
+    if (pick) { dot.from = pick[0]; dot.to = pick[1]; dot.route = pick.slice(2); }
+  }
+  function label(dt) {
+    if (tag.done && tag.a < .01) { tag.a = 0; return; }
+    if (dot.flee || t > IN + 8) tag.done = true;
+    var f = 14 / k, w = f * 3.1, h = f, off = Math.max(8.5, 5 / k) * 2.3 + 12 / k, A = pts[dot.from], B = pts[dot.to];
+    var len = Math.hypot(B.px - A.px, B.py - A.py) || 1, ux = (B.px - A.px) / len * dot.v, uy = (B.py - A.py) / len * dot.v, end = (1 - dot.at) * len / (dot.v || 1);
+    var sides = [-off - w / 2, off + w / 2];
+    /* How clear a side stays during the next moments on this line. */
+    function room(i, ahead) {
+      var best = 99, n, q;
+      for (n = 0; n <= 4; n++) { q = Math.min(end, ahead * n / 4); best = Math.min(best, clear(dot.x + ux * q + sides[i], dot.y + uy * q, w, h)); }
+      return best;
+    }
+    if (tag.a < .03) {
+      var i, v, top = 3; tag.side = -1;
+      for (i = 0; i < 2; i++) { v = room(i, .7); if (v > top) { top = v; tag.side = i; } }
+      if (tag.side < 0) { tag.a = 0; return; }
+    }
+    tag.x = dot.x + sides[tag.side]; tag.y = dot.y;
+    var free = room(tag.side, .22) > 2;
+    tag.a += ((tag.done || !free ? 0 : 1) - tag.a) * (1 - Math.exp(-dt * (free ? 7 : 18)));
+    if (clear(tag.x, tag.y, w, h) < 1) tag.a = 0;
+  }
+
+  function move(dt) {
+    var i, p, dx, dy, d, push, bx, by, tx, ty, on = clamp((t - .9) / 2, 0, 1), ready = clamp((t - 1) / .5, 0, 1), m = null;
+    if (mouse) { var q = box.getBoundingClientRect(); m = { x: (mouse.x - q.left) / k, y: (mouse.y - q.top) / k }; }
+    if (m && old && dt) rush += (Math.hypot(m.x - old.x, m.y - old.y) / dt - rush) * .35; else rush = 0;
+    old = m;
+    for (i = 0; i < pts.length; i++) {
+      p = pts[i]; tx = ty = 0; var e = ease(t - p.wait);
+      bx = p.sx + (p.x - p.sx) * e + on * p.a * (Math.sin(t * p.u + p.f) - Math.sin(p.f)) * .7;
+      by = p.sy + (p.y - p.sy) * e + on * p.b * (Math.sin(t * p.v + p.h) - Math.sin(p.h)) * .7;
+      if (m) {
+        dx = bx - m.x; dy = by - m.y; d = Math.sqrt(dx * dx + dy * dy) || 1;
+        if (d < 165) { push = 58 * Math.pow(1 - d / 165, 1.3) * ready; tx = dx / d * push; ty = dy / d * push; }
+        tx = clamp(bx + tx, p.r + 6, W - p.r - 6) - bx; ty = clamp(by + ty, p.r + 6, H - p.r - 6) - by;
+      }
+      /* A soft spring: out of the way, then floating back with a little give. */
+      p.vx += ((tx - p.mx) * 70 - p.vx * 10) * dt; p.vy += ((ty - p.my) * 70 - p.vy * 10) * dt;
+      p.mx += p.vx * dt; p.my += p.vy * dt;
+      p.px = clamp(bx + p.mx, p.r + 3, W - p.r - 3); p.py = clamp(by + p.my, p.r + 3, H - p.r - 3);
+    }
+    if (t > IN) { run(dt, m); label(dt); } else { var h = spot(); dot.x = h.x; dot.y = h.y; }
+  }
+  function draw() {
+    var i, a, b, p, u;
+    g.setTransform(dpr * k, 0, 0, dpr * k, 0, 0); g.clearRect(0, 0, W, H);
+    g.strokeStyle = C[0]; g.lineWidth = Math.max(2, 1.15 / k); g.globalAlpha = .38 * ease((t - .75) / .5); g.beginPath();
+    for (i = 0; i < E.length; i++) {
+      a = pts[E[i][0]]; b = pts[E[i][1]]; u = ease((t - .75 - i / E.length * .3) / .45);
+      if (u > 0) { g.moveTo(a.px, a.py); g.lineTo(a.px + (b.px - a.px) * u, a.py + (b.py - a.py) * u); }
+    }
+    g.stroke();
+    if (tag.a > .01) {
+      g.globalAlpha = tag.a; g.font = "600 " + 14 / k + 'px "Source Sans 3", sans-serif'; g.textAlign = "center"; g.textBaseline = "alphabetic";
+      g.lineJoin = "round"; g.lineWidth = 5 / k; g.strokeStyle = "#F9F8F4"; g.strokeText("Try me", tag.x, tag.y + 4.2 / k); g.fillStyle = "#1C4F4C"; g.fillText("Try me", tag.x, tag.y + 4.2 / k);
+    }
+    for (i = 0; i < pts.length; i++) {
+      p = pts[i]; g.globalAlpha = clamp((t - p.wait) / .4, 0, 1); g.fillStyle = p.c;
+      g.beginPath(); g.arc(p.px, p.py, p.r, 0, 6.2832); g.fill();
+    }
+    u = clamp((t - 1.2) / .3, 0, 1);
+    if (u) {
+      var x = dot.x, y = dot.y, r = Math.max(8.5, 5 / k);
+      g.fillStyle = "#1C4F4C"; g.globalAlpha = .2 * u; g.beginPath(); g.arc(x, y, r * 2.3, 0, 6.2832); g.fill();
+      g.globalAlpha = u; g.beginPath(); g.arc(x, y, r, 0, 6.2832); g.fill(); g.strokeStyle = "#F9F8F4"; g.lineWidth = r * .35; g.stroke();
+    }
+    g.globalAlpha = 1;
+  }
+  function frame(now) {
+    var dt = last ? Math.min(.05, (now - last) / 1000) : 0; last = now; t += dt;
+    move(dt); draw(); raf = requestAnimationFrame(frame);
+  }
+  function sync() {
+    var go = seen && !document.hidden && !paused && !calm.matches;
+    if (go && !raf) { last = 0; raf = requestAnimationFrame(frame); }
+    if (!go && raf) { cancelAnimationFrame(raf); raf = 0; }
+    box.classList.toggle("live", !calm.matches); btn.hidden = calm.matches;
+  }
+  function size() {
+    k = box.clientWidth / W; dpr = Math.min(window.devicePixelRatio || 1, 2);
+    cv.width = Math.round(W * k * dpr); cv.height = Math.round(H * k * dpr); draw();
+  }
+  btn.addEventListener("click", function () {
+    paused = !paused;
+    if (paused && t < IN) { t = IN; mouse = null; move(0); draw(); }
+    btn.toggleAttribute("data-paused", paused);
+    btn.setAttribute("aria-label", paused ? "Play animation" : "Pause animation"); sync();
+  });
+  document.addEventListener("visibilitychange", sync);
+  if (calm.addEventListener) calm.addEventListener("change", sync);
+  new IntersectionObserver(function (e) { seen = e[e.length - 1].isIntersecting; sync(); }).observe(box);
+  new ResizeObserver(size).observe(box);
+  if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    var area = box.closest("section");
+    area.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") mouse = { x: e.clientX, y: e.clientY }; }, { passive: true });
+    area.addEventListener("pointerleave", function () { mouse = null; });
+  }
+  /* Phones: a tap near the dot startles it. A click only fires for a tap, never for a scroll. */
+  var touch = false;
+  box.addEventListener("pointerdown", function (e) { touch = e.pointerType !== "mouse"; }, { passive: true });
+  box.addEventListener("click", function (e) {
+    if (!touch || !raf || t < IN) return;
+    var q = box.getBoundingClientRect(), x = (e.clientX - q.left) / k, y = (e.clientY - q.top) / k, reach = Math.max(140, 80 / k);
+    if (Math.hypot(x - dot.x, y - dot.y) < reach) { tap = { x: x, y: y, reach: reach, until: t + 1.2 }; dot.flee = false; }
+  });
+  k = box.clientWidth / W; stroll(); move(0); box.appendChild(cv); size(); sync();
+})();
+</script>
+</body>
+</html>
